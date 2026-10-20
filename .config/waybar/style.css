@@ -5,6 +5,7 @@
 @define-color yellow #d79921;
 @define-color orange #d65d0e;
 @define-color red    #cc241d;
+@define-color green  #98971a;
 
 * {
     font-family: "Noto Sans Serif";
@@ -70,7 +71,12 @@ window#waybar {
 }
 
 #pulseaudio.muted {
-    color: @gray;
+    color: @red;
+}
+
+#battery.charging,
+#battery.plugged {
+    color: @green;
 }
 
 #battery.warning:not(.charging) {

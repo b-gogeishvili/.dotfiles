@@ -24,7 +24,7 @@
     },
     "pulseaudio": {
         "format": "{icon}  {volume}%",
-        "format-muted": "  muted",
+        "format-muted": "<span font_family='Font Awesome 6 Free Solid' size='larger'></span>",
         "format-icons": { "default": ["", "", ""] },
         "on-click": "pavucontrol"
     },
