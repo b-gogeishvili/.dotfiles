@@ -1,3 +1,5 @@
+config-version = 2
+
 # 'after-startup-command' is run after 'after-login-command'
 # Available commands : https://nikitabobko.github.io/AeroSpace/commands
 after-startup-command = [
@@ -52,7 +54,7 @@ automatically-unhide-macos-hidden-apps = false
 
 [[on-window-detected]]
     if.app-id = 'com.microsoft.rdc.macos'
-    run = 'move-node-to-workspace M'
+    run = 'move-node-to-workspace S'
 
 [[on-window-detected]]
     if.app-id = 'com.microsoft.teams2'

@@ -4,8 +4,7 @@ add_newline = false
 
 format = """
 $container\
-$username\
-$hostname\
+$username\ $hostname\
 $kubernetes\
 $directory\
 $git_branch\

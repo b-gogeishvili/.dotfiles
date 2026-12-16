@@ -4,7 +4,7 @@ font-family = Noto Sans Mono
 font-size = 15
 
 background-opacity = 0.98
-theme = Catppuccin Mocha
+theme = Gruvbox Dark
 window-padding-color = background
 
 gtk-titlebar = false
