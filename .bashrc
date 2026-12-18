@@ -1,6 +1,6 @@
 [[ $- != *i* ]] && return
 
-PATH="$HOME/.local/bin:$HOME/.devcontainers/bin:$PATH"
+PATH="$HOME/.local/bin:$PATH"
 
 if [[ "$(uname -s)" == "Darwin" ]]; then
     eval "$(/opt/homebrew/bin/brew shellenv)"
@@ -50,7 +50,3 @@ alias ll="ls -alF"
 alias la="ls -A"
 alias l="ls -CF"
 
-
-### MANAGED BY RANCHER DESKTOP START (DO NOT EDIT)
-export PATH="/Users/bgogeishvili/.rd/bin:$PATH"
-### MANAGED BY RANCHER DESKTOP END (DO NOT EDIT)
