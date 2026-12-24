@@ -1,14 +1,43 @@
 [shell]
 font_family = "Roboto"
+corner_radius_scale = 0.25
+show_close_buttons = false
+
+[shell.animation]
+enabled = false
+
+[theme]
+builtin = "Kanagawa"
+
+[theme.templates]
+enable_community_templates = false
 
 [bar.default]
-margin_ends = 0 # full width (default is 100)
-radius = 0 # square corners
-concave_edge_corners = false # no inverted corners at the screen edge
-shadow = false # flat, no drop shadow
+font_scale = 1.2
+widget_spacing = 12
+end = [ "tray", "notifications", "clipboard", "network", "bluetooth", "volume", "brightness", "battery", "control-center", "session" ]
+margin_ends = 0 
+radius = 0
+concave_edge_corners = false
+shadow = false
 
 [widget.workspaces]
+pill_scale = 1.0
 style = "regular"
-capsule_radius = 0 # square corners
-active_pill_size = 1.0 # same size as inactive (default is 2.2)
+capsule_radius = 0
+active_pill_size = 1.0
 inactive_pill_size = 1.0
+
+[idle.behavior.lock]
+action = "lock"
+enabled = true
+timeout = 600
+
+[idle.behavior.screen-off]
+action = "screen_off"
+enabled = true
+timeout = 660
+
+[lockscreen]
+transition = []
+transition_duration = 100
