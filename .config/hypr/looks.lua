@@ -5,13 +5,13 @@
 -- Refer to https://wiki.hypr.land/configuring/core/config-options/
 hl.config({
     general = {
-        gaps_in  = 5,
-        gaps_out = 10,
+        gaps_in  = 2,
+        gaps_out = 6,
 
         border_size = 1,
 
         col = {
-            active_border   = { colors = {"rgba(33ccffee)", "rgba(00ff99ee)"}, angle = 45 },
+            active_border   = "rgba(e6e6e6ee)",
             inactive_border = "rgba(595959aa)",
         },
 
