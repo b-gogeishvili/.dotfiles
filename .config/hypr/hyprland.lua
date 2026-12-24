@@ -35,10 +35,10 @@ hl.monitor({
 ---------------------
 
 -- Set programs that you use
-local terminal = "foot"
-local fileManager = "thunar"
-local menu = "hyprlauncher"
-local browser = "firefox"
+local terminal = "uwsm app -- foot"
+local fileManager = "uwsm app -- thunar"
+local menu = "uwsm app -- hyprlauncher"
+local browser = "uwsm app -- firefox"
 
 
 -------------------
@@ -280,6 +280,7 @@ hl.bind(mainMod .. " + M", hl.dsp.exec_cmd("command -v hyprshutdown >/dev/null 2
 hl.bind(mainMod .. " + E", hl.dsp.exec_cmd(fileManager))
 hl.bind(mainMod .. " + V", hl.dsp.window.float({ action = "toggle" }))
 hl.bind(mainMod .. " + R", hl.dsp.exec_cmd(menu))
+hl.bind(mainMod .. " + B", hl.dsp.exec_cmd(browser))
 hl.bind(mainMod .. " + P", hl.dsp.window.pseudo())
 hl.bind(mainMod .. " + J", hl.dsp.layout("togglesplit"))    -- dwindle only
 
