@@ -1,5 +1,5 @@
 [shell]
-font_family = "Roboto"
+font_family = "FiraCode Nerd Font"
 corner_radius_scale = 0.25
 show_close_buttons = false
 
@@ -13,7 +13,7 @@ builtin = "Kanagawa"
 enable_community_templates = false
 
 [bar.default]
-font_scale = 1.2
+font_scale = 1.1
 widget_spacing = 12
 end = [ "tray", "notifications", "clipboard", "network", "bluetooth", "volume", "brightness", "battery", "control-center", "session" ]
 margin_ends = 0 
@@ -22,9 +22,10 @@ concave_edge_corners = false
 shadow = false
 
 [widget.workspaces]
+font_scale = 1.3
 pill_scale = 1.0
 style = "regular"
-capsule_radius = 0
+capsule_radius = 3
 active_pill_size = 1.0
 inactive_pill_size = 1.0
 
